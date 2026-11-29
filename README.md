@@ -42,10 +42,6 @@ $arthur = [
 - 🎧 I listen to rock — especially power metal.
 - 🐧 I use Arch btw — through [Omarchy](https://omarchy.org/).
 
-## Toolbox
-
-<img src="https://skillicons.dev/icons?i=java,php,py,c,js,html,css,bootstrap,tailwind,laravel,docker,git&perline=12" alt="Technologies: Java, PHP, Python, C, JavaScript, HTML, CSS, Bootstrap, Tailwind, Laravel, Docker and Git">
-
 <br>
 
 <div align="center">
